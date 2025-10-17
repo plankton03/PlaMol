@@ -1,0 +1,13 @@
+.env    
+.venv
+__pycache__
+venv/
+ChemMCP/
+PlaMol/models/ChemMCP/
+PlaMol/.logs
+frontend/.vite
+logs/
+.logs/
+frontend/node_modules/
+plamol.db
+plamol_v2.db

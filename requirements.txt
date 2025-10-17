@@ -1,0 +1,47 @@
+# Core LangChain packages
+langchain>=0.1.0
+langchain-community>=0.0.20
+langchain-groq>=0.0.1
+langgraph>=0.0.40
+langchain_tavily>=0.2.0
+langchain_openai>=0.2.0
+langsmith>=0.1.0
+
+
+# Search and web tools
+tavily-python>=0.3.1
+
+
+# Chemistry and scientific packages
+pubchempy>=1.0.4
+rdkit>=2025.3.5
+pint>=0.24
+# pkasolver
+
+# Core Python utilities
+pydantic>=2.7.0
+python-dotenv>=1.0.0
+typing-extensions>=4.0.0
+requests>=2.25.0
+cairosvg==2.8.2
+svgutils>=0.3.1
+torch>=2.3.0
+torch-geometric>=2.3.0
+pandas>=2.1.0
+
+
+
+# Core FastAPI
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+sse-starlette==2.0.0
+
+# Database (Async SQLite)
+aiosqlite==0.19.0
+sqlalchemy==2.0.25
+
+# Redis (with optional fallback)
+redis==5.0.1
+
+
+
