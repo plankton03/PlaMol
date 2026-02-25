@@ -2,17 +2,6 @@
 
 A ChatGPT-like interface for molecular analysis built with React and TypeScript.
 
-## Features
-
-- **Burger Menu Sidebar**: Left sidebar with prompt history and navigation
-- **Agent Mode Selection**: Toggle between single-agent and multi-agent modes
-- **Streaming Thinking Process**: Real-time display of AI thinking steps
-- **Review Section**: Comprehensive results display with different layouts for each mode
-- **Multi-Agent Mode**: Shows expert analysis from multiple scientists
-- **Single-Agent Mode**: Displays thought process summary
-- **Interactive Controls**: Regenerate, like/dislike, and version navigation buttons
-- **Responsive Design**: Works on desktop and mobile devices
-
 ## Getting Started
 
 ### Prerequisites
@@ -94,23 +83,6 @@ src/
 └── index.css          # Global styles and Tailwind CSS
 ```
 
-## Mock Backend
-
-The application includes a comprehensive mock backend that simulates:
-- Prompt processing with streaming thinking steps
-- Multi-agent and single-agent responses
-- Session management and history
-- Response regeneration
-- Version control
-
-## Technologies Used
-
-- **React 18** - UI framework
-- **TypeScript** - Type safety
-- **Vite** - Build tool and dev server
-- **Tailwind CSS** - Styling
-- **Lucide React** - Icons
-- **ESLint** - Code linting
 
 ## Features in Detail
 
@@ -140,13 +112,6 @@ After processing, the interface switches to review mode with:
 - Final answer presentation
 - Mode-specific content (scientist answers or thought summary)
 - Interactive controls for feedback and regeneration
-
-## Customization
-
-The application uses Tailwind CSS for styling. Key customization points:
-- Colors defined in `tailwind.config.js`
-- Component styles in `src/index.css`
-- Responsive breakpoints and spacing
 
 ## Browser Support
 
